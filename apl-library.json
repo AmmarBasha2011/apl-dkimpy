@@ -1,20 +1,20 @@
 {
-  "name": "dkimpy",
-  "package": "dkimpy",
-  "version": "1.0.0",
-  "title": "مكتبة dkimpy — مكتبة dkim للغة APL للغة APL",
-  "description": "مكتبة dkim للغة APL. كلمات عربية للغة APL تلف حزمة dkim.",
-  "entry": "dkimpy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dkimpy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dkimpy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dkimpy"
+ "name": "dkimpy",
+ "package": "dkimpy",
+ "version": "1.0.0",
+ "title": "مكتبة dkimpy للغة APL",
+ "description": "مكتبة dkim للغة APL. كلمات عربية للغة APL تلف حزمة dkim.",
+ "entry": "dkimpy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dkimpy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dkimpy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dkimpy"
 }
